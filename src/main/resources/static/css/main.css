@@ -712,6 +712,11 @@ input.birth-input[aria-invalid="true"] { border-color: var(--danger); }
         --pick-lift: 30px;
         --lift-room: 40px;
     }
+    /* 공유 묶음(카카오톡 · 링크 복사)과 다시 뽑기를 2:1 로 나눈다.
+       비율을 안 주면 다시 뽑기가 폭을 다 가져가 공유 버튼 글자가 세 줄로 접힌다 */
     .btn-row { flex-direction: row; }
-    .result-card img { width: 110px; flex-basis: 110px; }
+    .btn-row > .share-row { flex: 2 1 0; }
+    .btn-row > .btn { flex: 1 1 0; }
+    /* 카드 크기는 뒤집기 틀(.flip)에 준다. 이미지에 주면 틀(88px)을 넘어 설명 글자를 덮는다 */
+    .result-card .flip { width: 110px; flex-basis: 110px; }
 }
